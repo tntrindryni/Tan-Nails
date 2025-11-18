@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daftar Akun - Tan Nails</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style_1.css">
+</head>
+<body>
+    <div class="container">
+        <div class="register-container">
+            <div class="register-header">
+                <div class="register-logo">
+                    <i class="fas fa-hand-sparkles"></i>
+                    <span>Tan Nails</span>
+                </div>
+                <h2>Buat Akun Baru</h2>
+            </div>
+            
+            <div class="progress-bar">
+                <div class="progress-step active" data-step="1">
+                    <div class="step-number">1</div>
+                    <div class="step-label">Data Diri</div>
+                </div>
+                <div class="progress-step" data-step="2">
+                    <div class="step-number">2</div>
+                    <div class="step-label">Akun</div>
+                </div>
+                <div class="progress-step" data-step="3">
+                    <div class="step-number">3</div>
+                    <div class="step-label">Selesai</div>
+                </div>
+            </div>
+            
+            <form id="registerForm">
+                <!-- Step 1: Personal Information -->
+                <div class="form-step active" id="step-1">
+                    <div class="form-group">
+                        <label for="fullname">Nama Lengkap</label>
+                        <input type="text" id="fullname" class="form-control" placeholder="Masukkan nama lengkap" required>
+                        <div class="validation-message" id="fullname-message"></div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" class="form-control" placeholder="Masukkan email" required>
+                        <div class="validation-message" id="email-message"></div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="phone">Nomor Telepon</label>
+                        <input type="tel" id="phone" class="form-control" placeholder="Masukkan nomor telepon" required>
+                        <div class="validation-message" id="phone-message"></div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="birthdate">Tanggal Lahir</label>
+                        <input type="date" id="birthdate" class="form-control" required>
+                        <div class="validation-message" id="birthdate-message"></div>
+                    </div>
+                    
+                    <div class="form-navigation">
+                        <button type="button" class="btn btn-primary" id="nextToStep2">Selanjutnya</button>
+                    </div>
+                </div>
+                
+                <!-- Step 2: Account Information -->
+                <div class="form-step" id="step-2">
+                    <div class="form-group">
+                        <label for="username">Username</label>
+                        <input type="text" id="username" class="form-control" placeholder="Buat username" required>
+                        <div class="validation-message" id="username-message"></div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="password">Kata Sandi</label>
+                        <div class="password-container">
+                            <input type="password" id="password" class="form-control" placeholder="Buat kata sandi" required>
+                            <button type="button" class="toggle-password" id="togglePassword">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                        </div>
+                        <div class="password-strength" id="password-strength">
+                            <div class="strength-bar">
+                                <div class="strength-fill"></div>
+                            </div>
+                            <div class="strength-text">Kekuatan kata sandi: -</div>
+                        </div>
+                        <div class="validation-message" id="password-message"></div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="confirm-password">Konfirmasi Kata Sandi</label>
+                        <div class="password-container">
+                            <input type="password" id="confirm-password" class="form-control" placeholder="Ulangi kata sandi" required>
+                            <button type="button" class="toggle-password" id="toggleConfirmPassword">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                        </div>
+                        <div class="validation-message" id="confirm-password-message"></div>
+                    </div>
+                    
+                    <div class="checkbox-group">
+                        <input type="checkbox" id="terms" required>
+                        <label for="terms">Saya setuju dengan <a href="#">Syarat dan Ketentuan</a> serta <a href="#">Kebijakan Privasi</a> <span style="color: var(--error)"></span></label>
+                    </div>
+                    
+                    <div class="form-navigation">
+                        <button type="button" class="btn btn-secondary" id="backToStep1">Kembali</button>
+                        <button type="submit" class="btn btn-primary" id="submitForm">Daftar</button>
+                    </div>
+                </div>
+                
+                <!-- Step 3: Success Message -->
+                <div class="form-step" id="step-3">
+                    <div class="success-message">
+                        <div class="success-icon">
+                            <i class="fas fa-check-circle"></i>
+                        </div>
+                        <h3>Pendaftaran Berhasil!</h3>
+                        <p>Akun Anda telah berhasil dibuat. Silakan verifikasi email Anda untuk mengaktifkan akun.</p>
+                        <div style="margin-top: 30px; background: #f8f9fa; padding: 15px; border-radius: 8px;">
+                            <p style="font-weight: bold; margin-bottom: 10px;">Detail Akun Anda:</p>
+                            <p id="account-details">-</p>
+                        </div>
+                        <button type="button" class="btn btn-primary" id="goToLogin" style="margin-top: 20px;">Masuk ke Akun</button>
+                    </div>
+                </div>
+            </form>
+            
+            <div class="login-link">
+                Sudah punya akun? <a href="index.html">Masuk</a>
+            </div>
+        </div>
+    </div>
+
+    <script src="script_1.js"></script>
+</body>
+</html>

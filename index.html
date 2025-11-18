@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Tan Nails</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Login Page -->
+    <div id="login-page">
+        <div class="login-container">
+            <div class="login-left">
+                <div class="login-left-content">
+                    <h1>Selamat Datang di Tan Nails</h1>
+                    <p>Masuk ke akun Anda untuk menikmati layanan nail art premium dan booking dengan mudah.</p>
+                </div>
+            </div>
+            
+            <div class="login-right">
+                <div class="login-form-container">
+                    <div class="login-logo">
+                        <i class="fas fa-hand-sparkles"></i>
+                        <span>Tan Nails</span>
+                    </div>
+                                        
+                    <form id="loginForm">
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" class="form-control" placeholder="Masukkan email Anda" required>
+                            <div class="error-message" id="email-error">Email tidak valid</div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="password">Kata Sandi</label>
+                            <div class="password-container">
+                                <input type="password" id="password" class="form-control" placeholder="Masukkan kata sandi Anda" required>
+                                <button type="button" class="toggle-password" id="togglePassword">
+                                </button>
+                            </div>
+                            <div class="error-message" id="password-error">Kata sandi salah</div>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary" id="loginBtn">Masuk</button>
+
+                        <div class="signup-link">
+                            Belum punya akun? <a href="index_1.html" id="showSignup">Daftar</a>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
